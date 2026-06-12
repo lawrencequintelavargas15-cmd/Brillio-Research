@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1055124470204",
+    "project_id": "brillio-research-databas-b4e70",
+    "storage_bucket": "brillio-research-databas-b4e70.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1055124470204:android:50a3e21c77bff520fb93b9",
+        "android_client_info": {
+          "package_name": "com.example.brillioapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCvVcSZaxRql3eTAOBlsrCz_fxyj7Juq7c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
